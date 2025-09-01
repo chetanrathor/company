@@ -1,0 +1,5516 @@
+{
+  "noOfGroups": 2861,
+  "clusters": {
+    "allExperience": {
+      "type": "job",
+      "state": "open",
+      "label": "Experience",
+      "selectType": "single",
+      "paramKey": "qcallExperience",
+      "isSearchApplicable": false,
+      "data": [
+        {
+          "id": "1",
+          "label": "Experienced",
+          "count": 2805
+        },
+        {
+          "id": "0",
+          "label": "Entry Level",
+          "count": 717
+        }
+      ]
+    },
+    "dateBucket": {
+      "type": "job",
+      "state": "open",
+      "label": "Job posting date",
+      "selectType": "single",
+      "paramKey": "liveAge",
+      "data": [
+        {
+          "id": "7",
+          "label": "<7 Days",
+          "count": null
+        },
+        {
+          "id": "15",
+          "label": "<15 Days",
+          "count": null
+        }
+      ]
+    },
+    "resdexDateBucket": {
+      "type": "job",
+      "state": "open",
+      "label": "Company activity date",
+      "selectType": "single",
+      "paramKey": "resdexAge",
+      "data": [
+        {
+          "id": "7",
+          "label": "<7 Days",
+          "count": null
+        },
+        {
+          "id": "15",
+          "label": "<15 Days",
+          "count": null
+        }
+      ]
+    },
+    "ownership_type": {
+      "type": "resdex",
+      "state": "open",
+      "label": "Ownership type",
+      "selectType": "multi",
+      "paramKey": "qcownershipType",
+      "isSearchApplicable": false,
+      "data": [
+        {
+          "id": "229",
+          "label": "Private",
+          "count": 2189
+        },
+        {
+          "id": "231",
+          "label": "Public",
+          "count": 177
+        },
+        {
+          "id": "225",
+          "label": "LLP",
+          "count": 37
+        },
+        {
+          "id": "223",
+          "label": "LLC",
+          "count": 18
+        },
+        {
+          "id": "235",
+          "label": "Partnership",
+          "count": 4
+        },
+        {
+          "id": "237",
+          "label": "Sole Proprietorship",
+          "count": 2
+        },
+        {
+          "id": "221",
+          "label": "JV",
+          "count": 1
+        }
+      ]
+    },
+    "business_size": {
+      "type": "resdex",
+      "state": "open",
+      "label": "Company type",
+      "selectType": "multi",
+      "paramKey": "qcbusinessSize",
+      "isSearchApplicable": false,
+      "data": [
+        {
+          "id": "211",
+          "label": "Corporate",
+          "count": 1297
+        },
+        {
+          "id": "213",
+          "label": "Foreign MNC",
+          "count": 670
+        },
+        {
+          "id": "217",
+          "label": "Indian MNC",
+          "count": 227
+        },
+        {
+          "id": "62",
+          "label": "Startup",
+          "count": 221
+        },
+        {
+          "id": "63",
+          "label": "Others",
+          "count": 3
+        },
+        {
+          "id": "60",
+          "label": "MNC",
+          "count": 2
+        },
+        {
+          "id": "215",
+          "label": "Govt/PSU",
+          "count": 2
+        }
+      ]
+    },
+    "nature_of_business": {
+      "type": "resdex",
+      "state": "open",
+      "label": "Nature of business",
+      "selectType": "single",
+      "paramKey": "qcnatureOfBusiness",
+      "isSearchApplicable": false,
+      "data": [
+        {
+          "id": "209",
+          "label": "B2B",
+          "count": 2364
+        },
+        {
+          "id": "207",
+          "label": "B2C",
+          "count": 310
+        },
+        {
+          "id": "263",
+          "label": "SaaS",
+          "count": 186
+        },
+        {
+          "id": "261",
+          "label": "D2C",
+          "count": 8
+        },
+        {
+          "id": "259",
+          "label": "PaaS",
+          "count": 6
+        }
+      ]
+    },
+    "offering_type": {
+      "type": "resdex",
+      "state": "open",
+      "label": "Offering type",
+      "selectType": "single",
+      "paramKey": "qcofferingType",
+      "isSearchApplicable": false,
+      "data": [
+        {
+          "id": "70",
+          "label": "Service",
+          "count": 1988
+        },
+        {
+          "id": "69",
+          "label": "Product",
+          "count": 630
+        },
+        {
+          "id": "201",
+          "label": "R&D/Development Center",
+          "count": 25
+        },
+        {
+          "id": "203",
+          "label": "Innovation Labs",
+          "count": 16
+        },
+        {
+          "id": "71",
+          "label": "Others",
+          "count": 3
+        },
+        {
+          "id": "205",
+          "label": "Captive",
+          "count": 1
+        }
+      ]
+    },
+    "employer_type": {
+      "type": "resdex",
+      "state": "open",
+      "label": "Employer type",
+      "selectType": "single",
+      "paramKey": "qcemployerType",
+      "isSearchApplicable": false,
+      "data": [
+        {
+          "id": "197",
+          "label": "Company",
+          "count": 2393
+        },
+        {
+          "id": "267",
+          "label": "AmbitionBox Top 2000 companies",
+          "count": 394
+        },
+        {
+          "id": "199",
+          "label": "Consultant",
+          "count": 5
+        }
+      ]
+    },
+    "companySector": {
+      "type": "resdex",
+      "state": "open",
+      "label": "Sector",
+      "selectType": "multi",
+      "paramKey": "qccompanySector",
+      "isSearchApplicable": false,
+      "data": [
+        {
+          "id": "11",
+          "label": "IT Services",
+          "count": 2136
+        },
+        {
+          "id": "12",
+          "label": "Technology",
+          "count": 725
+        }
+      ]
+    },
+    "allRole": {
+      "type": "job",
+      "state": "open",
+      "label": "Role",
+      "selectType": "multi",
+      "paramKey": "qcallRole",
+      "isSearchApplicable": true,
+      "data": [
+        {
+          "id": "275",
+          "label": "Software Development - Other",
+          "count": 1193
+        },
+        {
+          "id": "255",
+          "label": "Back End Developer",
+          "count": 975
+        },
+        {
+          "id": "265",
+          "label": "Full Stack Developer",
+          "count": 823
+        },
+        {
+          "id": "273",
+          "label": "Technical Lead",
+          "count": 607
+        },
+        {
+          "id": "163",
+          "label": "Business Analyst",
+          "count": 404
+        },
+        {
+          "id": "272",
+          "label": "Technical Architect",
+          "count": 395
+        },
+        {
+          "id": "540",
+          "label": "Business Development Manager (BDM)",
+          "count": 385
+        },
+        {
+          "id": "539",
+          "label": "Business Development Executive (BDE)",
+          "count": 384
+        },
+        {
+          "id": "205",
+          "label": "System Administrator / Engineer",
+          "count": 349
+        },
+        {
+          "id": "1418",
+          "label": "Other",
+          "count": 337
+        },
+        {
+          "id": "227",
+          "label": "DevOps Engineer",
+          "count": 319
+        },
+        {
+          "id": "264",
+          "label": "Front End Developer",
+          "count": 318
+        },
+        {
+          "id": "217",
+          "label": "Database Administrator",
+          "count": 278
+        },
+        {
+          "id": "235",
+          "label": "Automation Test Engineer",
+          "count": 275
+        },
+        {
+          "id": "383",
+          "label": "IT Support - Other",
+          "count": 268
+        },
+        {
+          "id": "271",
+          "label": "Solution Architect",
+          "count": 230
+        },
+        {
+          "id": "240",
+          "label": "Manual Test Engineer",
+          "count": 226
+        },
+        {
+          "id": "252",
+          "label": "Quality Assurance and Testing - Other",
+          "count": 218
+        },
+        {
+          "id": "505",
+          "label": "IT Project Manager",
+          "count": 209
+        },
+        {
+          "id": "268",
+          "label": "Mobile / App Developer",
+          "count": 206
+        },
+        {
+          "id": "236",
+          "label": "Blockchain Quality Assurance Engineer",
+          "count": 205
+        },
+        {
+          "id": "730",
+          "label": "Content Creation / Writer",
+          "count": 205
+        },
+        {
+          "id": "200",
+          "label": "Network (Support) Engineer",
+          "count": 204
+        },
+        {
+          "id": "555",
+          "label": "Key Account Manager",
+          "count": 204
+        },
+        {
+          "id": "705",
+          "label": "Technical Consultant",
+          "count": 203
+        },
+        {
+          "id": "625",
+          "label": "Web Designer",
+          "count": 202
+        },
+        {
+          "id": "258",
+          "label": "Data Engineer",
+          "count": 186
+        },
+        {
+          "id": "702",
+          "label": "Functional Consultant",
+          "count": 185
+        },
+        {
+          "id": "168",
+          "label": "Data Engineer",
+          "count": 181
+        },
+        {
+          "id": "515",
+          "label": "Project Manager",
+          "count": 178
+        },
+        {
+          "id": "261",
+          "label": "Engineering Manager",
+          "count": 175
+        },
+        {
+          "id": "249",
+          "label": "Test Analyst",
+          "count": 172
+        },
+        {
+          "id": "425",
+          "label": "Marketing Manager",
+          "count": 169
+        },
+        {
+          "id": "177",
+          "label": "Data Science & Machine Learning - Other",
+          "count": 164
+        },
+        {
+          "id": "615",
+          "label": "Graphic Designer",
+          "count": 162
+        },
+        {
+          "id": "384",
+          "label": "IT & Information Security - Other",
+          "count": 159
+        },
+        {
+          "id": "232",
+          "label": "Site Reliability Engineer",
+          "count": 146
+        },
+        {
+          "id": "164",
+          "label": "Data Analyst",
+          "count": 140
+        },
+        {
+          "id": "346",
+          "label": "IT Recruiter",
+          "count": 137
+        },
+        {
+          "id": "267",
+          "label": "Head - Engineering",
+          "count": 136
+        },
+        {
+          "id": "600",
+          "label": "UI / UX Designer",
+          "count": 134
+        },
+        {
+          "id": "440",
+          "label": "Product Manager - Other",
+          "count": 133
+        },
+        {
+          "id": "169",
+          "label": "Data Scientist",
+          "count": 131
+        },
+        {
+          "id": "276",
+          "label": "Accountant / Accounts Executive",
+          "count": 130
+        },
+        {
+          "id": "270",
+          "label": "Search Engineer",
+          "count": 129
+        },
+        {
+          "id": "220",
+          "label": "Database Developer / Engineer",
+          "count": 122
+        },
+        {
+          "id": "365",
+          "label": "IT Infrastructure Services - Other",
+          "count": 121
+        },
+        {
+          "id": "138",
+          "label": "Operations - Other",
+          "count": 116
+        },
+        {
+          "id": "339",
+          "label": "HR Generalist",
+          "count": 116
+        },
+        {
+          "id": "563",
+          "label": "Direct Sales Executive",
+          "count": 110
+        },
+        {
+          "id": "178",
+          "label": "Data Science & Analytics - Other",
+          "count": 109
+        },
+        {
+          "id": "320",
+          "label": "Finance & Accounting - Other",
+          "count": 109
+        },
+        {
+          "id": "353",
+          "label": "Human Resources - Other",
+          "count": 105
+        },
+        {
+          "id": "119",
+          "label": "Customer Success Associate",
+          "count": 104
+        },
+        {
+          "id": "432",
+          "label": "Product Manager",
+          "count": 102
+        },
+        {
+          "id": "564",
+          "label": "Field Sales Executive",
+          "count": 102
+        },
+        {
+          "id": "412",
+          "label": "SEO",
+          "count": 101
+        },
+        {
+          "id": "350",
+          "label": "Recruitment & Talent Acquisition - Other",
+          "count": 99
+        },
+        {
+          "id": "377",
+          "label": "System Security Engineer",
+          "count": 99
+        },
+        {
+          "id": "233",
+          "label": "DevOps - Other",
+          "count": 97
+        },
+        {
+          "id": "551",
+          "label": "Branch Sales Executive",
+          "count": 97
+        },
+        {
+          "id": "413",
+          "label": "Social Media Marketing",
+          "count": 96
+        },
+        {
+          "id": "263",
+          "label": "ERP Developer",
+          "count": 94
+        },
+        {
+          "id": "348",
+          "label": "Non IT Recruiter",
+          "count": 94
+        },
+        {
+          "id": "302",
+          "label": "Financial Analyst",
+          "count": 93
+        },
+        {
+          "id": "259",
+          "label": "Data Platform Engineer",
+          "count": 91
+        },
+        {
+          "id": "494",
+          "label": "Project Manager - Manufacturing",
+          "count": 91
+        },
+        {
+          "id": "707",
+          "label": "IT Consulting - Other",
+          "count": 91
+        },
+        {
+          "id": "248",
+          "label": "Software Developer in Test (SDET)",
+          "count": 90
+        },
+        {
+          "id": "560",
+          "label": "Enterprise & B2B Sales - Other",
+          "count": 89
+        },
+        {
+          "id": "135",
+          "label": "Operations Manager",
+          "count": 88
+        },
+        {
+          "id": "226",
+          "label": "DevOps Consultant / Architect",
+          "count": 88
+        },
+        {
+          "id": "156",
+          "label": "Customer Service",
+          "count": 87
+        },
+        {
+          "id": "154",
+          "label": "Technical Support - Voice / Blended",
+          "count": 86
+        },
+        {
+          "id": "734",
+          "label": "Technical Content Developer",
+          "count": 86
+        },
+        {
+          "id": "545",
+          "label": "Pre Sales Consultant",
+          "count": 85
+        },
+        {
+          "id": "120",
+          "label": "Customer Success Manager",
+          "count": 84
+        },
+        {
+          "id": "131",
+          "label": "Technical Support - Non Voice",
+          "count": 84
+        },
+        {
+          "id": "269",
+          "label": "Practice Manager / Head",
+          "count": 83
+        },
+        {
+          "id": "354",
+          "label": "Cloud System Administration",
+          "count": 81
+        },
+        {
+          "id": "414",
+          "label": "Digital Marketing - Other",
+          "count": 80
+        },
+        {
+          "id": "376",
+          "label": "Security Engineer / Analyst",
+          "count": 79
+        },
+        {
+          "id": "364",
+          "label": "System Analyst",
+          "count": 78
+        },
+        {
+          "id": "368",
+          "label": "Cyber Security",
+          "count": 77
+        },
+        {
+          "id": "575",
+          "label": "Customer Engagement",
+          "count": 76
+        },
+        {
+          "id": "157",
+          "label": "Customer Success, Service & Operations - Other",
+          "count": 75
+        },
+        {
+          "id": "225",
+          "label": "DBA / Data warehousing - Other",
+          "count": 75
+        },
+        {
+          "id": "243",
+          "label": "Post Silicon Test Engineer",
+          "count": 75
+        },
+        {
+          "id": "245",
+          "label": "QA Team Manager",
+          "count": 75
+        },
+        {
+          "id": "214",
+          "label": "Data warehouse Architect / Consultant",
+          "count": 74
+        },
+        {
+          "id": "153",
+          "label": "Non Tech Support - Voice / Blended",
+          "count": 73
+        },
+        {
+          "id": "155",
+          "label": "Voice / Blended - Other",
+          "count": 73
+        },
+        {
+          "id": "215",
+          "label": "Data warehouse Developer",
+          "count": 73
+        },
+        {
+          "id": "254",
+          "label": "Automation Developer",
+          "count": 73
+        },
+        {
+          "id": "566",
+          "label": "Regional Sales Manager (B2C)",
+          "count": 73
+        },
+        {
+          "id": "172",
+          "label": "Machine Learning Engineer",
+          "count": 72
+        },
+        {
+          "id": "570",
+          "label": "Telesales",
+          "count": 72
+        },
+        {
+          "id": "202",
+          "label": "Network Manager / Administrator",
+          "count": 70
+        },
+        {
+          "id": "507",
+          "label": "Program Manager - Technology / IT",
+          "count": 70
+        },
+        {
+          "id": "537",
+          "label": "Quality Assurance - Other",
+          "count": 70
+        }
+      ],
+      "dataWithParent": [
+        {
+          "parent": "Software Development",
+          "data": [
+            {
+              "id": "275",
+              "label": "Software Development - Other",
+              "count": 1193
+            },
+            {
+              "id": "255",
+              "label": "Back End Developer",
+              "count": 975
+            },
+            {
+              "id": "265",
+              "label": "Full Stack Developer",
+              "count": 823
+            },
+            {
+              "id": "273",
+              "label": "Technical Lead",
+              "count": 607
+            },
+            {
+              "id": "272",
+              "label": "Technical Architect",
+              "count": 395
+            },
+            {
+              "id": "264",
+              "label": "Front End Developer",
+              "count": 318
+            },
+            {
+              "id": "271",
+              "label": "Solution Architect",
+              "count": 230
+            },
+            {
+              "id": "268",
+              "label": "Mobile / App Developer",
+              "count": 206
+            },
+            {
+              "id": "258",
+              "label": "Data Engineer",
+              "count": 186
+            },
+            {
+              "id": "261",
+              "label": "Engineering Manager",
+              "count": 175
+            },
+            {
+              "id": "267",
+              "label": "Head - Engineering",
+              "count": 136
+            },
+            {
+              "id": "270",
+              "label": "Search Engineer",
+              "count": 129
+            },
+            {
+              "id": "263",
+              "label": "ERP Developer",
+              "count": 94
+            },
+            {
+              "id": "259",
+              "label": "Data Platform Engineer",
+              "count": 91
+            },
+            {
+              "id": "269",
+              "label": "Practice Manager / Head",
+              "count": 83
+            },
+            {
+              "id": "254",
+              "label": "Automation Developer",
+              "count": 73
+            }
+          ]
+        },
+        {
+          "parent": "Business Intelligence & Analytics",
+          "data": [
+            {
+              "id": "163",
+              "label": "Business Analyst",
+              "count": 404
+            },
+            {
+              "id": "164",
+              "label": "Data Analyst",
+              "count": 140
+            }
+          ]
+        },
+        {
+          "parent": "BD / Pre Sales",
+          "data": [
+            {
+              "id": "540",
+              "label": "Business Development Manager (BDM)",
+              "count": 385
+            },
+            {
+              "id": "539",
+              "label": "Business Development Executive (BDE)",
+              "count": 384
+            },
+            {
+              "id": "545",
+              "label": "Pre Sales Consultant",
+              "count": 85
+            }
+          ]
+        },
+        {
+          "parent": "IT Network",
+          "data": [
+            {
+              "id": "205",
+              "label": "System Administrator / Engineer",
+              "count": 349
+            },
+            {
+              "id": "200",
+              "label": "Network (Support) Engineer",
+              "count": 204
+            },
+            {
+              "id": "202",
+              "label": "Network Manager / Administrator",
+              "count": 70
+            }
+          ]
+        },
+        {
+          "parent": "Other",
+          "data": [
+            {
+              "id": "1418",
+              "label": "Other",
+              "count": 337
+            }
+          ]
+        },
+        {
+          "parent": "DevOps",
+          "data": [
+            {
+              "id": "227",
+              "label": "DevOps Engineer",
+              "count": 319
+            },
+            {
+              "id": "232",
+              "label": "Site Reliability Engineer",
+              "count": 146
+            },
+            {
+              "id": "233",
+              "label": "DevOps - Other",
+              "count": 97
+            },
+            {
+              "id": "226",
+              "label": "DevOps Consultant / Architect",
+              "count": 88
+            }
+          ]
+        },
+        {
+          "parent": "DBA / Data warehousing",
+          "data": [
+            {
+              "id": "217",
+              "label": "Database Administrator",
+              "count": 278
+            },
+            {
+              "id": "220",
+              "label": "Database Developer / Engineer",
+              "count": 122
+            },
+            {
+              "id": "225",
+              "label": "DBA / Data warehousing - Other",
+              "count": 75
+            },
+            {
+              "id": "214",
+              "label": "Data warehouse Architect / Consultant",
+              "count": 74
+            },
+            {
+              "id": "215",
+              "label": "Data warehouse Developer",
+              "count": 73
+            }
+          ]
+        },
+        {
+          "parent": "Quality Assurance and Testing",
+          "data": [
+            {
+              "id": "235",
+              "label": "Automation Test Engineer",
+              "count": 275
+            },
+            {
+              "id": "240",
+              "label": "Manual Test Engineer",
+              "count": 226
+            },
+            {
+              "id": "252",
+              "label": "Quality Assurance and Testing - Other",
+              "count": 218
+            },
+            {
+              "id": "236",
+              "label": "Blockchain Quality Assurance Engineer",
+              "count": 205
+            },
+            {
+              "id": "249",
+              "label": "Test Analyst",
+              "count": 172
+            },
+            {
+              "id": "248",
+              "label": "Software Developer in Test (SDET)",
+              "count": 90
+            },
+            {
+              "id": "243",
+              "label": "Post Silicon Test Engineer",
+              "count": 75
+            },
+            {
+              "id": "245",
+              "label": "QA Team Manager",
+              "count": 75
+            }
+          ]
+        },
+        {
+          "parent": "IT Support",
+          "data": [
+            {
+              "id": "383",
+              "label": "IT Support - Other",
+              "count": 268
+            }
+          ]
+        },
+        {
+          "parent": "Technology / IT",
+          "data": [
+            {
+              "id": "505",
+              "label": "IT Project Manager",
+              "count": 209
+            },
+            {
+              "id": "507",
+              "label": "Program Manager - Technology / IT",
+              "count": 70
+            }
+          ]
+        },
+        {
+          "parent": "Content Management (Print / Online / Electronic)",
+          "data": [
+            {
+              "id": "730",
+              "label": "Content Creation / Writer",
+              "count": 205
+            },
+            {
+              "id": "734",
+              "label": "Technical Content Developer",
+              "count": 86
+            }
+          ]
+        },
+        {
+          "parent": "Enterprise & B2B Sales",
+          "data": [
+            {
+              "id": "555",
+              "label": "Key Account Manager",
+              "count": 204
+            },
+            {
+              "id": "551",
+              "label": "Branch Sales Executive",
+              "count": 97
+            },
+            {
+              "id": "560",
+              "label": "Enterprise & B2B Sales - Other",
+              "count": 89
+            }
+          ]
+        },
+        {
+          "parent": "IT Consulting",
+          "data": [
+            {
+              "id": "705",
+              "label": "Technical Consultant",
+              "count": 203
+            },
+            {
+              "id": "702",
+              "label": "Functional Consultant",
+              "count": 185
+            },
+            {
+              "id": "707",
+              "label": "IT Consulting - Other",
+              "count": 91
+            }
+          ]
+        },
+        {
+          "parent": "Other Design",
+          "data": [
+            {
+              "id": "625",
+              "label": "Web Designer",
+              "count": 202
+            },
+            {
+              "id": "615",
+              "label": "Graphic Designer",
+              "count": 162
+            }
+          ]
+        },
+        {
+          "parent": "Data Science & Machine Learning",
+          "data": [
+            {
+              "id": "168",
+              "label": "Data Engineer",
+              "count": 181
+            },
+            {
+              "id": "177",
+              "label": "Data Science & Machine Learning - Other",
+              "count": 164
+            },
+            {
+              "id": "169",
+              "label": "Data Scientist",
+              "count": 131
+            },
+            {
+              "id": "172",
+              "label": "Machine Learning Engineer",
+              "count": 72
+            }
+          ]
+        },
+        {
+          "parent": "Other Program / Project Management",
+          "data": [
+            {
+              "id": "515",
+              "label": "Project Manager",
+              "count": 178
+            }
+          ]
+        },
+        {
+          "parent": "Marketing",
+          "data": [
+            {
+              "id": "425",
+              "label": "Marketing Manager",
+              "count": 169
+            }
+          ]
+        },
+        {
+          "parent": "IT & Information Security - Other",
+          "data": [
+            {
+              "id": "384",
+              "label": "IT & Information Security - Other",
+              "count": 159
+            }
+          ]
+        },
+        {
+          "parent": "Recruitment & Talent Acquisition",
+          "data": [
+            {
+              "id": "346",
+              "label": "IT Recruiter",
+              "count": 137
+            },
+            {
+              "id": "350",
+              "label": "Recruitment & Talent Acquisition - Other",
+              "count": 99
+            },
+            {
+              "id": "348",
+              "label": "Non IT Recruiter",
+              "count": 94
+            }
+          ]
+        },
+        {
+          "parent": "UI / UX",
+          "data": [
+            {
+              "id": "600",
+              "label": "UI / UX Designer",
+              "count": 134
+            }
+          ]
+        },
+        {
+          "parent": "Product Management - Other",
+          "data": [
+            {
+              "id": "440",
+              "label": "Product Manager - Other",
+              "count": 133
+            }
+          ]
+        },
+        {
+          "parent": "Accounting & Taxation",
+          "data": [
+            {
+              "id": "276",
+              "label": "Accountant / Accounts Executive",
+              "count": 130
+            }
+          ]
+        },
+        {
+          "parent": "IT Infrastructure Services",
+          "data": [
+            {
+              "id": "365",
+              "label": "IT Infrastructure Services - Other",
+              "count": 121
+            },
+            {
+              "id": "354",
+              "label": "Cloud System Administration",
+              "count": 81
+            },
+            {
+              "id": "364",
+              "label": "System Analyst",
+              "count": 78
+            }
+          ]
+        },
+        {
+          "parent": "Operations",
+          "data": [
+            {
+              "id": "138",
+              "label": "Operations - Other",
+              "count": 116
+            },
+            {
+              "id": "135",
+              "label": "Operations Manager",
+              "count": 88
+            }
+          ]
+        },
+        {
+          "parent": "HR Operations",
+          "data": [
+            {
+              "id": "339",
+              "label": "HR Generalist",
+              "count": 116
+            }
+          ]
+        },
+        {
+          "parent": "Retail & B2C Sales",
+          "data": [
+            {
+              "id": "563",
+              "label": "Direct Sales Executive",
+              "count": 110
+            },
+            {
+              "id": "564",
+              "label": "Field Sales Executive",
+              "count": 102
+            },
+            {
+              "id": "566",
+              "label": "Regional Sales Manager (B2C)",
+              "count": 73
+            },
+            {
+              "id": "570",
+              "label": "Telesales",
+              "count": 72
+            }
+          ]
+        },
+        {
+          "parent": "Data Science & Analytics - Other",
+          "data": [
+            {
+              "id": "178",
+              "label": "Data Science & Analytics - Other",
+              "count": 109
+            }
+          ]
+        },
+        {
+          "parent": "Finance & Accounting - Other",
+          "data": [
+            {
+              "id": "320",
+              "label": "Finance & Accounting - Other",
+              "count": 109
+            }
+          ]
+        },
+        {
+          "parent": "Human Resources - Other",
+          "data": [
+            {
+              "id": "353",
+              "label": "Human Resources - Other",
+              "count": 105
+            }
+          ]
+        },
+        {
+          "parent": "Customer Success",
+          "data": [
+            {
+              "id": "119",
+              "label": "Customer Success Associate",
+              "count": 104
+            },
+            {
+              "id": "120",
+              "label": "Customer Success Manager",
+              "count": 84
+            }
+          ]
+        },
+        {
+          "parent": "Product Management - Technology",
+          "data": [
+            {
+              "id": "432",
+              "label": "Product Manager",
+              "count": 102
+            }
+          ]
+        },
+        {
+          "parent": "Digital Marketing",
+          "data": [
+            {
+              "id": "412",
+              "label": "SEO",
+              "count": 101
+            },
+            {
+              "id": "413",
+              "label": "Social Media Marketing",
+              "count": 96
+            },
+            {
+              "id": "414",
+              "label": "Digital Marketing - Other",
+              "count": 80
+            }
+          ]
+        },
+        {
+          "parent": "IT Security",
+          "data": [
+            {
+              "id": "377",
+              "label": "System Security Engineer",
+              "count": 99
+            },
+            {
+              "id": "376",
+              "label": "Security Engineer / Analyst",
+              "count": 79
+            },
+            {
+              "id": "368",
+              "label": "Cyber Security",
+              "count": 77
+            }
+          ]
+        },
+        {
+          "parent": "Finance",
+          "data": [
+            {
+              "id": "302",
+              "label": "Financial Analyst",
+              "count": 93
+            }
+          ]
+        },
+        {
+          "parent": "Construction / Manufacturing",
+          "data": [
+            {
+              "id": "494",
+              "label": "Project Manager - Manufacturing",
+              "count": 91
+            }
+          ]
+        },
+        {
+          "parent": "Customer Success, Service & Operations - Other",
+          "data": [
+            {
+              "id": "156",
+              "label": "Customer Service",
+              "count": 87
+            },
+            {
+              "id": "157",
+              "label": "Customer Success, Service & Operations - Other",
+              "count": 75
+            }
+          ]
+        },
+        {
+          "parent": "Voice / Blended",
+          "data": [
+            {
+              "id": "154",
+              "label": "Technical Support - Voice / Blended",
+              "count": 86
+            },
+            {
+              "id": "153",
+              "label": "Non Tech Support - Voice / Blended",
+              "count": 73
+            },
+            {
+              "id": "155",
+              "label": "Voice / Blended - Other",
+              "count": 73
+            }
+          ]
+        },
+        {
+          "parent": "Non Voice",
+          "data": [
+            {
+              "id": "131",
+              "label": "Technical Support - Non Voice",
+              "count": 84
+            }
+          ]
+        },
+        {
+          "parent": "Sales Support & Operations",
+          "data": [
+            {
+              "id": "575",
+              "label": "Customer Engagement",
+              "count": 76
+            }
+          ]
+        },
+        {
+          "parent": "Quality Assurance - Other",
+          "data": [
+            {
+              "id": "537",
+              "label": "Quality Assurance - Other",
+              "count": 70
+            }
+          ]
+        }
+      ]
+    },
+    "allLocation": {
+      "type": "job",
+      "state": "open",
+      "label": "Location",
+      "selectType": "multi",
+      "paramKey": "qcallJobLocation",
+      "isSearchApplicable": true,
+      "data": [
+        {
+          "id": "97",
+          "label": "Bengaluru",
+          "count": 1219
+        },
+        {
+          "id": "9508",
+          "label": "Delhi / NCR",
+          "count": 1033
+        },
+        {
+          "id": "17",
+          "label": "Hyderabad",
+          "count": 836
+        },
+        {
+          "id": "139",
+          "label": "Pune",
+          "count": 835
+        },
+        {
+          "id": "9509",
+          "label": "Mumbai (All Areas)",
+          "count": 814
+        },
+        {
+          "id": "183",
+          "label": "Chennai",
+          "count": 786
+        },
+        {
+          "id": "134",
+          "label": "Mumbai",
+          "count": 661
+        },
+        {
+          "id": "6",
+          "label": "New Delhi",
+          "count": 492
+        },
+        {
+          "id": "73",
+          "label": "Gurugram",
+          "count": 432
+        },
+        {
+          "id": "220",
+          "label": "Noida",
+          "count": 407
+        },
+        {
+          "id": "232",
+          "label": "Kolkata",
+          "count": 383
+        },
+        {
+          "id": "51",
+          "label": "Ahmedabad",
+          "count": 277
+        },
+        {
+          "id": "138",
+          "label": "Navi Mumbai",
+          "count": 140
+        },
+        {
+          "id": "110",
+          "label": "Kochi",
+          "count": 121
+        },
+        {
+          "id": "184",
+          "label": "Coimbatore",
+          "count": 115
+        },
+        {
+          "id": "125",
+          "label": "Indore",
+          "count": 96
+        },
+        {
+          "id": "173",
+          "label": "Jaipur",
+          "count": 95
+        },
+        {
+          "id": "6108",
+          "label": "Bangalore Rural",
+          "count": 91
+        },
+        {
+          "id": "4",
+          "label": "Chandigarh",
+          "count": 80
+        },
+        {
+          "id": "135",
+          "label": "Mumbai Suburban",
+          "count": 76
+        },
+        {
+          "id": "120",
+          "label": "Thiruvananthapuram",
+          "count": 73
+        },
+        {
+          "id": "323",
+          "label": "Thane",
+          "count": 73
+        },
+        {
+          "id": "167",
+          "label": "Mohali",
+          "count": 70
+        },
+        {
+          "id": "65",
+          "label": "Vadodara",
+          "count": 65
+        },
+        {
+          "id": "136",
+          "label": "Nagpur",
+          "count": 65
+        },
+        {
+          "id": "155",
+          "label": "Bhubaneswar",
+          "count": 61
+        },
+        {
+          "id": "64",
+          "label": "Surat",
+          "count": 47
+        },
+        {
+          "id": "216",
+          "label": "Lucknow",
+          "count": 39
+        },
+        {
+          "id": "26",
+          "label": "Visakhapatnam",
+          "count": 36
+        },
+        {
+          "id": "72",
+          "label": "Faridabad",
+          "count": 36
+        },
+        {
+          "id": "350",
+          "label": "Greater Noida",
+          "count": 35
+        },
+        {
+          "id": "188",
+          "label": "Madurai",
+          "count": 33
+        },
+        {
+          "id": "123",
+          "label": "Bhopal",
+          "count": 32
+        },
+        {
+          "id": "58",
+          "label": "Gandhinagar",
+          "count": 30
+        },
+        {
+          "id": "213",
+          "label": "Ghaziabad",
+          "count": 28
+        },
+        {
+          "id": "109",
+          "label": "Kozhikode",
+          "count": 26
+        },
+        {
+          "id": "137",
+          "label": "Nashik",
+          "count": 26
+        },
+        {
+          "id": "166",
+          "label": "Ludhiana",
+          "count": 24
+        },
+        {
+          "id": "63",
+          "label": "Rajkot",
+          "count": 23
+        },
+        {
+          "id": "106",
+          "label": "Mysuru",
+          "count": 22
+        },
+        {
+          "id": "194",
+          "label": "Tiruchirapalli",
+          "count": 22
+        },
+        {
+          "id": "224",
+          "label": "Dehradun",
+          "count": 22
+        },
+        {
+          "id": "38",
+          "label": "Patna",
+          "count": 21
+        },
+        {
+          "id": "94",
+          "label": "Ranchi",
+          "count": 20
+        },
+        {
+          "id": "191",
+          "label": "Salem",
+          "count": 19
+        },
+        {
+          "id": "131",
+          "label": "Aurangabad",
+          "count": 18
+        },
+        {
+          "id": "215",
+          "label": "Kanpur",
+          "count": 18
+        },
+        {
+          "id": "25",
+          "label": "Vijayawada",
+          "count": 17
+        },
+        {
+          "id": "33",
+          "label": "Guwahati",
+          "count": 17
+        },
+        {
+          "id": "105",
+          "label": "Mangaluru",
+          "count": 17
+        },
+        {
+          "id": "43",
+          "label": "Raipur",
+          "count": 16
+        },
+        {
+          "id": "46",
+          "label": "Panaji",
+          "count": 16
+        },
+        {
+          "id": "119",
+          "label": "Thrissur",
+          "count": 15
+        },
+        {
+          "id": "162",
+          "label": "Amritsar",
+          "count": 15
+        },
+        {
+          "id": "177",
+          "label": "Udaipur",
+          "count": 15
+        },
+        {
+          "id": "221",
+          "label": "Varanasi",
+          "count": 15
+        },
+        {
+          "id": "208",
+          "label": "Agra",
+          "count": 14
+        },
+        {
+          "id": "103",
+          "label": "Hubli",
+          "count": 13
+        },
+        {
+          "id": "98",
+          "label": "Belgaum",
+          "count": 12
+        },
+        {
+          "id": "111",
+          "label": "Ernakulam",
+          "count": 12
+        },
+        {
+          "id": "206",
+          "label": "Puducherry",
+          "count": 12
+        },
+        {
+          "id": "77",
+          "label": "Panipat",
+          "count": 11
+        },
+        {
+          "id": "165",
+          "label": "Jalandhar",
+          "count": 11
+        },
+        {
+          "id": "210",
+          "label": "Prayagraj",
+          "count": 11
+        },
+        {
+          "id": "295",
+          "label": "Manesar",
+          "count": 11
+        },
+        {
+          "id": "305",
+          "label": "Panchkula",
+          "count": 11
+        },
+        {
+          "id": "319",
+          "label": "Sonipat",
+          "count": 11
+        },
+        {
+          "id": "27",
+          "label": "Warangal",
+          "count": 10
+        },
+        {
+          "id": "60",
+          "label": "Jamnagar",
+          "count": 10
+        },
+        {
+          "id": "169",
+          "label": "Patiala",
+          "count": 10
+        },
+        {
+          "id": "175",
+          "label": "Jodhpur",
+          "count": 10
+        },
+        {
+          "id": "93",
+          "label": "Jamshedpur",
+          "count": 9
+        },
+        {
+          "id": "126",
+          "label": "Jabalpur",
+          "count": 9
+        },
+        {
+          "id": "176",
+          "label": "Kota",
+          "count": 9
+        },
+        {
+          "id": "558",
+          "label": "Tiruppur",
+          "count": 9
+        },
+        {
+          "id": "21",
+          "label": "Nizamabad",
+          "count": 8
+        },
+        {
+          "id": "24",
+          "label": "Tirupati",
+          "count": 8
+        },
+        {
+          "id": "74",
+          "label": "Hisar",
+          "count": 8
+        },
+        {
+          "id": "505",
+          "label": "Dombivli",
+          "count": 8
+        },
+        {
+          "id": "591",
+          "label": "Howrah",
+          "count": 8
+        },
+        {
+          "id": "4521",
+          "label": "Zirakpur",
+          "count": 8
+        },
+        {
+          "id": "16",
+          "label": "Guntur",
+          "count": 7
+        },
+        {
+          "id": "20",
+          "label": "Nellore",
+          "count": 7
+        },
+        {
+          "id": "41",
+          "label": "Bhilai",
+          "count": 7
+        },
+        {
+          "id": "130",
+          "label": "Ahmednagar",
+          "count": 7
+        },
+        {
+          "id": "196",
+          "label": "Vellore",
+          "count": 7
+        },
+        {
+          "id": "228",
+          "label": "Asansol",
+          "count": 7
+        },
+        {
+          "id": "229",
+          "label": "Durgapur",
+          "count": 7
+        },
+        {
+          "id": "233",
+          "label": "Siliguri",
+          "count": 7
+        },
+        {
+          "id": "275",
+          "label": "Haridwar",
+          "count": 7
+        },
+        {
+          "id": "284",
+          "label": "Kanchipuram",
+          "count": 7
+        },
+        {
+          "id": "329",
+          "label": "Yamunanagar",
+          "count": 7
+        },
+        {
+          "id": "3531",
+          "label": "Goregaon",
+          "count": 7
+        },
+        {
+          "id": "42",
+          "label": "Bilaspur",
+          "count": 6
+        },
+        {
+          "id": "75",
+          "label": "Karnal",
+          "count": 6
+        }
+      ]
+    },
+    "allDept": {
+      "type": "job",
+      "state": "open",
+      "label": "Department",
+      "selectType": "multi",
+      "paramKey": "qcallDept",
+      "isSearchApplicable": true,
+      "data": [
+        {
+          "id": "5",
+          "label": "Engineering - Software & QA",
+          "count": 2218
+        },
+        {
+          "id": "14",
+          "label": "Sales & Business Development",
+          "count": 1182
+        },
+        {
+          "id": "3",
+          "label": "Data Science & Analytics",
+          "count": 814
+        },
+        {
+          "id": "8",
+          "label": "IT & Information Security",
+          "count": 686
+        },
+        {
+          "id": "2",
+          "label": "Customer Success, Service & Operations",
+          "count": 665
+        },
+        {
+          "id": "15",
+          "label": "UX, Design & Architecture",
+          "count": 618
+        },
+        {
+          "id": "9",
+          "label": "Marketing & Communication",
+          "count": 602
+        },
+        {
+          "id": "4",
+          "label": "Engineering - Hardware & Networks",
+          "count": 595
+        },
+        {
+          "id": "7",
+          "label": "Human Resources",
+          "count": 590
+        },
+        {
+          "id": "12",
+          "label": "Project & Program Management",
+          "count": 575
+        },
+        {
+          "id": "6",
+          "label": "Finance & Accounting",
+          "count": 475
+        },
+        {
+          "id": "19",
+          "label": "Consulting",
+          "count": 411
+        },
+        {
+          "id": "20",
+          "label": "Content, Editorial & Journalism",
+          "count": 352
+        },
+        {
+          "id": "37",
+          "label": "Other",
+          "count": 337
+        },
+        {
+          "id": "10",
+          "label": "Product Management",
+          "count": 251
+        },
+        {
+          "id": "16",
+          "label": "Administration & Facilities",
+          "count": 204
+        },
+        {
+          "id": "11",
+          "label": "Production, Manufacturing & Engineering",
+          "count": 176
+        },
+        {
+          "id": "13",
+          "label": "Quality Assurance",
+          "count": 162
+        },
+        {
+          "id": "36",
+          "label": "Teaching & Training",
+          "count": 155
+        },
+        {
+          "id": "30",
+          "label": "Research & Development",
+          "count": 141
+        },
+        {
+          "id": "29",
+          "label": "Procurement & Supply Chain",
+          "count": 135
+        },
+        {
+          "id": "1",
+          "label": "BFSI, Investments & Trading",
+          "count": 105
+        },
+        {
+          "id": "26",
+          "label": "Legal & Regulatory",
+          "count": 93
+        },
+        {
+          "id": "35",
+          "label": "Strategic & Top Management",
+          "count": 84
+        },
+        {
+          "id": "31",
+          "label": "Risk Management & Compliance",
+          "count": 76
+        },
+        {
+          "id": "25",
+          "label": "Healthcare & Life Sciences",
+          "count": 61
+        },
+        {
+          "id": "18",
+          "label": "Construction & Site Engineering",
+          "count": 60
+        },
+        {
+          "id": "24",
+          "label": "Food, Beverage & Hospitality",
+          "count": 45
+        },
+        {
+          "id": "27",
+          "label": "Media Production & Entertainment",
+          "count": 31
+        },
+        {
+          "id": "28",
+          "label": "Merchandising, Retail & eCommerce",
+          "count": 30
+        },
+        {
+          "id": "23",
+          "label": "Environment Health & Safety",
+          "count": 19
+        },
+        {
+          "id": "32",
+          "label": "Security Services",
+          "count": 17
+        },
+        {
+          "id": "17",
+          "label": "Aviation & Aerospace",
+          "count": 11
+        },
+        {
+          "id": "21",
+          "label": "CSR & Social Service",
+          "count": 9
+        },
+        {
+          "id": "22",
+          "label": "Energy & Mining",
+          "count": 6
+        },
+        {
+          "id": "34",
+          "label": "Sports, Fitness & Personal Care",
+          "count": 2
+        }
+      ]
+    },
+    "additionalTag": {
+      "type": "resdex",
+      "state": "open",
+      "label": "Additional tags",
+      "selectType": "multi",
+      "paramKey": "qcadditionalTag",
+      "isSearchApplicable": true,
+      "data": [
+        {
+          "id": "243",
+          "label": "Minicorn",
+          "count": 59
+        },
+        {
+          "id": "68",
+          "label": "E-commerce",
+          "count": 49
+        },
+        {
+          "id": "241",
+          "label": "Soonicorn",
+          "count": 44
+        },
+        {
+          "id": "253",
+          "label": "Unicorn",
+          "count": 39
+        },
+        {
+          "id": "61",
+          "label": "Conglomerate",
+          "count": 15
+        },
+        {
+          "id": "251",
+          "label": "Foreign Unicorn",
+          "count": 8
+        },
+        {
+          "id": "257",
+          "label": "Graduated Unicorn",
+          "count": 4
+        },
+        {
+          "id": "255",
+          "label": "Former Unicorn",
+          "count": 3
+        },
+        {
+          "id": "265",
+          "label": "Web 3.0",
+          "count": 1
+        }
+      ]
+    },
+    "topCompany": {
+      "type": "resdex",
+      "state": "open",
+      "label": "Top company",
+      "selectType": "multi",
+      "paramKey": "qccustomTag",
+      "isSearchApplicable": false,
+      "data": [
+        {
+          "id": "195",
+          "label": "TOP",
+          "count": 287
+        },
+        {
+          "id": "269",
+          "label": "Work-Life Balance",
+          "count": 157
+        },
+        {
+          "id": "284",
+          "label": "Highly Rated by Women",
+          "count": 137
+        },
+        {
+          "id": "279",
+          "label": "Culture",
+          "count": 89
+        },
+        {
+          "id": "281",
+          "label": "Work Satisfaction",
+          "count": 81
+        },
+        {
+          "id": "275",
+          "label": "Salary & Benefits",
+          "count": 70
+        },
+        {
+          "id": "277",
+          "label": "Skill Development",
+          "count": 67
+        },
+        {
+          "id": "81",
+          "label": "Forbes Global 2000",
+          "count": 57
+        },
+        {
+          "id": "271",
+          "label": "Career Growth",
+          "count": 57
+        },
+        {
+          "id": "273",
+          "label": "Job Security",
+          "count": 53
+        }
+      ]
+    },
+    "companyIndustry": {
+      "type": "resdex",
+      "state": "open",
+      "label": "Industry",
+      "selectType": "multi",
+      "paramKey": "qccompanyIndustry",
+      "isSearchApplicable": true,
+      "data": [
+        {
+          "id": "105",
+          "label": "Emerging Technologies",
+          "count": 35
+        },
+        {
+          "id": "107",
+          "label": "Hardware & Networking",
+          "count": 51
+        },
+        {
+          "id": "108",
+          "label": "Internet",
+          "count": 202
+        },
+        {
+          "id": "109",
+          "label": "IT Services & Consulting",
+          "count": 2136
+        },
+        {
+          "id": "110",
+          "label": "Software Product",
+          "count": 437
+        },
+        {
+          "id": "131",
+          "label": "Medical Services / Hospital",
+          "count": 258
+        },
+        {
+          "id": "133",
+          "label": "Education / Training",
+          "count": 236
+        },
+        {
+          "id": "156",
+          "label": "Industrial Equipment / Machinery",
+          "count": 229
+        },
+        {
+          "id": "132",
+          "label": "Pharmaceutical & Life Sciences",
+          "count": 224
+        },
+        {
+          "id": "164",
+          "label": "Engineering & Construction",
+          "count": 206
+        },
+        {
+          "id": "113",
+          "label": "Financial Services",
+          "count": 200
+        },
+        {
+          "id": "169",
+          "label": "Real Estate",
+          "count": 167
+        },
+        {
+          "id": "134",
+          "label": "E-Learning / EdTech",
+          "count": 150
+        },
+        {
+          "id": "148",
+          "label": "Auto Components",
+          "count": 139
+        },
+        {
+          "id": "127",
+          "label": "Recruitment / Staffing",
+          "count": 138
+        },
+        {
+          "id": "172",
+          "label": "Advertising & Marketing",
+          "count": 137
+        },
+        {
+          "id": "114",
+          "label": "FinTech / Payments",
+          "count": 113
+        },
+        {
+          "id": "102",
+          "label": "BPO / Call Centre",
+          "count": 112
+        },
+        {
+          "id": "151",
+          "label": "Chemicals",
+          "count": 98
+        },
+        {
+          "id": "146",
+          "label": "Textile & Apparel",
+          "count": 91
+        },
+        {
+          "id": "101",
+          "label": "Analytics / KPO / Research",
+          "count": 75
+        },
+        {
+          "id": "149",
+          "label": "Automobile",
+          "count": 75
+        },
+        {
+          "id": "163",
+          "label": "Courier / Logistics",
+          "count": 75
+        },
+        {
+          "id": "145",
+          "label": "Retail",
+          "count": 71
+        },
+        {
+          "id": "104",
+          "label": "Electronics Manufacturing",
+          "count": 70
+        },
+        {
+          "id": "150",
+          "label": "Building Material",
+          "count": 70
+        },
+        {
+          "id": "111",
+          "label": "Telecom / ISP",
+          "count": 66
+        },
+        {
+          "id": "126",
+          "label": "Management Consulting",
+          "count": 66
+        },
+        {
+          "id": "140",
+          "label": "Food Processing",
+          "count": 65
+        },
+        {
+          "id": "184",
+          "label": "NGO / Social Services / Industry Associations",
+          "count": 65
+        },
+        {
+          "id": "137",
+          "label": "Consumer Electronics & Appliances",
+          "count": 63
+        },
+        {
+          "id": "153",
+          "label": "Electrical Equipment",
+          "count": 63
+        },
+        {
+          "id": "139",
+          "label": "FMCG",
+          "count": 62
+        },
+        {
+          "id": "167",
+          "label": "Power",
+          "count": 58
+        },
+        {
+          "id": "115",
+          "label": "Insurance",
+          "count": 57
+        },
+        {
+          "id": "143",
+          "label": "Hotels & Restaurants",
+          "count": 56
+        },
+        {
+          "id": "177",
+          "label": "Printing & Publishing",
+          "count": 56
+        },
+        {
+          "id": "103",
+          "label": "Electronic Components / Semiconductors",
+          "count": 55
+        },
+        {
+          "id": "117",
+          "label": "NBFC",
+          "count": 50
+        },
+        {
+          "id": "130",
+          "label": "Medical Devices & Equipment",
+          "count": 48
+        },
+        {
+          "id": "165",
+          "label": "Oil & Gas",
+          "count": 46
+        },
+        {
+          "id": "147",
+          "label": "Travel & Tourism",
+          "count": 40
+        },
+        {
+          "id": "112",
+          "label": "Banking",
+          "count": 38
+        },
+        {
+          "id": "175",
+          "label": "Film / Music / Entertainment",
+          "count": 36
+        },
+        {
+          "id": "119",
+          "label": "Accounting / Auditing",
+          "count": 34
+        },
+        {
+          "id": "155",
+          "label": "Industrial Automation",
+          "count": 34
+        },
+        {
+          "id": "158",
+          "label": "Metals & Mining",
+          "count": 31
+        },
+        {
+          "id": "123",
+          "label": "Facility Management Services",
+          "count": 29
+        },
+        {
+          "id": "128",
+          "label": "Biotechnology",
+          "count": 29
+        },
+        {
+          "id": "120",
+          "label": "Architecture / Interior Design",
+          "count": 28
+        },
+        {
+          "id": "157",
+          "label": "Iron & Steel",
+          "count": 28
+        },
+        {
+          "id": "141",
+          "label": "Furniture & Furnishing",
+          "count": 27
+        },
+        {
+          "id": "159",
+          "label": "Packaging & Containers",
+          "count": 24
+        },
+        {
+          "id": "135",
+          "label": "Beauty & Personal Care",
+          "count": 23
+        },
+        {
+          "id": "162",
+          "label": "Aviation",
+          "count": 22
+        },
+        {
+          "id": "129",
+          "label": "Clinical Research / Contract Research",
+          "count": 21
+        },
+        {
+          "id": "138",
+          "label": "Fitness & Wellness",
+          "count": 21
+        },
+        {
+          "id": "116",
+          "label": "Investment Banking / Venture Capital / Private Equity",
+          "count": 20
+        },
+        {
+          "id": "176",
+          "label": "Gaming",
+          "count": 20
+        },
+        {
+          "id": "180",
+          "label": "Agriculture / Forestry / Fishing",
+          "count": 20
+        },
+        {
+          "id": "183",
+          "label": "Miscellaneous",
+          "count": 20
+        },
+        {
+          "id": "124",
+          "label": "Law Enforcement / Security Services",
+          "count": 18
+        },
+        {
+          "id": "152",
+          "label": "Defence & Aerospace",
+          "count": 18
+        },
+        {
+          "id": "160",
+          "label": "Petrochemical / Plastics / Rubber",
+          "count": 18
+        },
+        {
+          "id": "122",
+          "label": "Design",
+          "count": 17
+        },
+        {
+          "id": "125",
+          "label": "Legal",
+          "count": 17
+        },
+        {
+          "id": "136",
+          "label": "Beverage",
+          "count": 17
+        },
+        {
+          "id": "142",
+          "label": "Gems & Jewellery",
+          "count": 17
+        },
+        {
+          "id": "154",
+          "label": "Fertilizers / Pesticides / Agro chemicals",
+          "count": 17
+        },
+        {
+          "id": "171",
+          "label": "Water Treatment / Waste Management",
+          "count": 17
+        },
+        {
+          "id": "179",
+          "label": "TV / Radio",
+          "count": 17
+        },
+        {
+          "id": "166",
+          "label": "Ports & Shipping",
+          "count": 16
+        },
+        {
+          "id": "182",
+          "label": "Import & Export",
+          "count": 14
+        },
+        {
+          "id": "173",
+          "label": "Animation & VFX",
+          "count": 12
+        },
+        {
+          "id": "170",
+          "label": "Urban Transport",
+          "count": 9
+        },
+        {
+          "id": "121",
+          "label": "Content Development / Language",
+          "count": 8
+        },
+        {
+          "id": "161",
+          "label": "Pulp & Paper",
+          "count": 5
+        },
+        {
+          "id": "174",
+          "label": "Events / Live Entertainment",
+          "count": 5
+        },
+        {
+          "id": "181",
+          "label": "Government / Public Administration",
+          "count": 5
+        },
+        {
+          "id": "178",
+          "label": "Sports / Leisure & Recreation",
+          "count": 4
+        },
+        {
+          "id": "144",
+          "label": "Leather",
+          "count": 3
+        },
+        {
+          "id": "168",
+          "label": "Railways",
+          "count": 2
+        }
+      ],
+      "dataWithParent": [
+        {
+          "parent": "Technology",
+          "data": [
+            {
+              "id": "105",
+              "label": "Emerging Technologies",
+              "count": 35
+            },
+            {
+              "id": "107",
+              "label": "Hardware & Networking",
+              "count": 51
+            },
+            {
+              "id": "108",
+              "label": "Internet",
+              "count": 202
+            },
+            {
+              "id": "110",
+              "label": "Software Product",
+              "count": 437
+            },
+            {
+              "id": "104",
+              "label": "Electronics Manufacturing",
+              "count": 70
+            },
+            {
+              "id": "103",
+              "label": "Electronic Components / Semiconductors",
+              "count": 55
+            }
+          ]
+        },
+        {
+          "parent": "IT Services",
+          "data": [
+            {
+              "id": "109",
+              "label": "IT Services & Consulting",
+              "count": 2136
+            }
+          ]
+        },
+        {
+          "parent": "Healthcare & Life Sciences",
+          "data": [
+            {
+              "id": "131",
+              "label": "Medical Services / Hospital",
+              "count": 258
+            },
+            {
+              "id": "132",
+              "label": "Pharmaceutical & Life Sciences",
+              "count": 224
+            },
+            {
+              "id": "130",
+              "label": "Medical Devices & Equipment",
+              "count": 48
+            },
+            {
+              "id": "128",
+              "label": "Biotechnology",
+              "count": 29
+            },
+            {
+              "id": "129",
+              "label": "Clinical Research / Contract Research",
+              "count": 21
+            }
+          ]
+        },
+        {
+          "parent": "Education",
+          "data": [
+            {
+              "id": "133",
+              "label": "Education / Training",
+              "count": 236
+            },
+            {
+              "id": "134",
+              "label": "E-Learning / EdTech",
+              "count": 150
+            }
+          ]
+        },
+        {
+          "parent": "Manufacturing & Production",
+          "data": [
+            {
+              "id": "156",
+              "label": "Industrial Equipment / Machinery",
+              "count": 229
+            },
+            {
+              "id": "148",
+              "label": "Auto Components",
+              "count": 139
+            },
+            {
+              "id": "151",
+              "label": "Chemicals",
+              "count": 98
+            },
+            {
+              "id": "149",
+              "label": "Automobile",
+              "count": 75
+            },
+            {
+              "id": "150",
+              "label": "Building Material",
+              "count": 70
+            },
+            {
+              "id": "153",
+              "label": "Electrical Equipment",
+              "count": 63
+            },
+            {
+              "id": "155",
+              "label": "Industrial Automation",
+              "count": 34
+            },
+            {
+              "id": "158",
+              "label": "Metals & Mining",
+              "count": 31
+            },
+            {
+              "id": "157",
+              "label": "Iron & Steel",
+              "count": 28
+            },
+            {
+              "id": "159",
+              "label": "Packaging & Containers",
+              "count": 24
+            },
+            {
+              "id": "152",
+              "label": "Defence & Aerospace",
+              "count": 18
+            },
+            {
+              "id": "160",
+              "label": "Petrochemical / Plastics / Rubber",
+              "count": 18
+            },
+            {
+              "id": "154",
+              "label": "Fertilizers / Pesticides / Agro chemicals",
+              "count": 17
+            },
+            {
+              "id": "161",
+              "label": "Pulp & Paper",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "parent": "Infrastructure, Transport & Real Estate",
+          "data": [
+            {
+              "id": "164",
+              "label": "Engineering & Construction",
+              "count": 206
+            },
+            {
+              "id": "169",
+              "label": "Real Estate",
+              "count": 167
+            },
+            {
+              "id": "163",
+              "label": "Courier / Logistics",
+              "count": 75
+            },
+            {
+              "id": "167",
+              "label": "Power",
+              "count": 58
+            },
+            {
+              "id": "165",
+              "label": "Oil & Gas",
+              "count": 46
+            },
+            {
+              "id": "162",
+              "label": "Aviation",
+              "count": 22
+            },
+            {
+              "id": "171",
+              "label": "Water Treatment / Waste Management",
+              "count": 17
+            },
+            {
+              "id": "166",
+              "label": "Ports & Shipping",
+              "count": 16
+            },
+            {
+              "id": "170",
+              "label": "Urban Transport",
+              "count": 9
+            },
+            {
+              "id": "168",
+              "label": "Railways",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "parent": "BFSI",
+          "data": [
+            {
+              "id": "113",
+              "label": "Financial Services",
+              "count": 200
+            },
+            {
+              "id": "114",
+              "label": "FinTech / Payments",
+              "count": 113
+            },
+            {
+              "id": "115",
+              "label": "Insurance",
+              "count": 57
+            },
+            {
+              "id": "117",
+              "label": "NBFC",
+              "count": 50
+            },
+            {
+              "id": "112",
+              "label": "Banking",
+              "count": 38
+            },
+            {
+              "id": "116",
+              "label": "Investment Banking / Venture Capital / Private Equity",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "parent": "Professional Services",
+          "data": [
+            {
+              "id": "127",
+              "label": "Recruitment / Staffing",
+              "count": 138
+            },
+            {
+              "id": "126",
+              "label": "Management Consulting",
+              "count": 66
+            },
+            {
+              "id": "119",
+              "label": "Accounting / Auditing",
+              "count": 34
+            },
+            {
+              "id": "123",
+              "label": "Facility Management Services",
+              "count": 29
+            },
+            {
+              "id": "120",
+              "label": "Architecture / Interior Design",
+              "count": 28
+            },
+            {
+              "id": "124",
+              "label": "Law Enforcement / Security Services",
+              "count": 18
+            },
+            {
+              "id": "122",
+              "label": "Design",
+              "count": 17
+            },
+            {
+              "id": "125",
+              "label": "Legal",
+              "count": 17
+            },
+            {
+              "id": "121",
+              "label": "Content Development / Language",
+              "count": 8
+            }
+          ]
+        },
+        {
+          "parent": "Media, Entertainment & Telecom",
+          "data": [
+            {
+              "id": "172",
+              "label": "Advertising & Marketing",
+              "count": 137
+            },
+            {
+              "id": "111",
+              "label": "Telecom / ISP",
+              "count": 66
+            },
+            {
+              "id": "177",
+              "label": "Printing & Publishing",
+              "count": 56
+            },
+            {
+              "id": "175",
+              "label": "Film / Music / Entertainment",
+              "count": 36
+            },
+            {
+              "id": "176",
+              "label": "Gaming",
+              "count": 20
+            },
+            {
+              "id": "179",
+              "label": "TV / Radio",
+              "count": 17
+            },
+            {
+              "id": "173",
+              "label": "Animation & VFX",
+              "count": 12
+            },
+            {
+              "id": "174",
+              "label": "Events / Live Entertainment",
+              "count": 5
+            },
+            {
+              "id": "178",
+              "label": "Sports / Leisure & Recreation",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "parent": "BPM",
+          "data": [
+            {
+              "id": "102",
+              "label": "BPO / Call Centre",
+              "count": 112
+            },
+            {
+              "id": "101",
+              "label": "Analytics / KPO / Research",
+              "count": 75
+            }
+          ]
+        },
+        {
+          "parent": "Consumer, Retail & Hospitality",
+          "data": [
+            {
+              "id": "146",
+              "label": "Textile & Apparel",
+              "count": 91
+            },
+            {
+              "id": "145",
+              "label": "Retail",
+              "count": 71
+            },
+            {
+              "id": "140",
+              "label": "Food Processing",
+              "count": 65
+            },
+            {
+              "id": "137",
+              "label": "Consumer Electronics & Appliances",
+              "count": 63
+            },
+            {
+              "id": "139",
+              "label": "FMCG",
+              "count": 62
+            },
+            {
+              "id": "143",
+              "label": "Hotels & Restaurants",
+              "count": 56
+            },
+            {
+              "id": "147",
+              "label": "Travel & Tourism",
+              "count": 40
+            },
+            {
+              "id": "141",
+              "label": "Furniture & Furnishing",
+              "count": 27
+            },
+            {
+              "id": "135",
+              "label": "Beauty & Personal Care",
+              "count": 23
+            },
+            {
+              "id": "138",
+              "label": "Fitness & Wellness",
+              "count": 21
+            },
+            {
+              "id": "136",
+              "label": "Beverage",
+              "count": 17
+            },
+            {
+              "id": "142",
+              "label": "Gems & Jewellery",
+              "count": 17
+            },
+            {
+              "id": "144",
+              "label": "Leather",
+              "count": 3
+            }
+          ]
+        },
+        {
+          "parent": "Miscellaneous",
+          "data": [
+            {
+              "id": "184",
+              "label": "NGO / Social Services / Industry Associations",
+              "count": 65
+            },
+            {
+              "id": "180",
+              "label": "Agriculture / Forestry / Fishing",
+              "count": 20
+            },
+            {
+              "id": "183",
+              "label": "Miscellaneous",
+              "count": 20
+            },
+            {
+              "id": "182",
+              "label": "Import & Export",
+              "count": 14
+            },
+            {
+              "id": "181",
+              "label": "Government / Public Administration",
+              "count": 5
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "sid": "17287556099439380_2",
+  "clusterOrder": [
+    "business_size",
+    "allLocation",
+    "companyIndustry",
+    "allDept",
+    "allExperience",
+    "nature_of_business",
+    "dateBucket"
+  ],
+  "tagsOrder": [
+    "businessSize",
+    "primaryIndustry",
+    "additionalTag",
+    "natureofBusiness"
+  ],
+  "queryParamMap": {
+    "category_id": "116",
+    "clusters": [
+      "qccompanyIndustry"
+    ],
+    "qccompanyIndustry": [
+      105,
+      107,
+      108,
+      109,
+      110
+    ],
+    "qcount": 48,
+    "pageNo": 8,
+    "searchType": "companySearch",
+    "sid": "17287556099439380_1",
+    "urltype": "search_by_category_id",
+    "seoKey": "/it-companies-in-india-cat116",
+    "categoryName": "IT Companies"
+  },
+  "redUrl": "/companies-hiring-in-india",
+  "seo": {
+    "title": "List of top IT Companies companies hiring in India - Naukri.com",
+    "descp": "List of the top IT Companies companies in India such as People Tech, C Com Enterprises, BGD Tech, Nettv4u, Systech Solutions.",
+    "params": {
+      "type": "IT Companies"
+    }
+  },
+  "fatFooterData": {
+    "fatfooterHeading": "Popular companies in category IT Companies",
+    "fatfooter": [
+      {
+        "tab": "Company By Industry",
+        "urlSet": [
+          {
+            "text": "Emerging Technologies companies in India",
+            "url": "https://www.naukri.com/emerging-technologies-companies-in-india-ind105"
+          },
+          {
+            "text": "Hardware & Networking companies in India",
+            "url": "https://www.naukri.com/hardware-and-networking-companies-in-india-ind107"
+          },
+          {
+            "text": "Internet companies in India",
+            "url": "https://www.naukri.com/internet-companies-in-india-ind108"
+          },
+          {
+            "text": "IT Services & Consulting companies in India",
+            "url": "https://www.naukri.com/it-services-and-consulting-companies-in-india-ind109"
+          },
+          {
+            "text": "Software Product companies in India",
+            "url": "https://www.naukri.com/software-product-companies-in-india-ind110"
+          },
+          {
+            "text": "Medical Services / Hospital companies in India",
+            "url": "https://www.naukri.com/medical-services-hospital-companies-in-india-ind131"
+          },
+          {
+            "text": "Education / Training companies in India",
+            "url": "https://www.naukri.com/education-training-companies-in-india-ind133"
+          },
+          {
+            "text": "Industrial Equipment / Machinery companies in India",
+            "url": "https://www.naukri.com/industrial-equipment-machinery-companies-in-india-ind156"
+          },
+          {
+            "text": "Pharmaceutical & Life Sciences companies in India",
+            "url": "https://www.naukri.com/pharmaceutical-and-life-sciences-companies-in-india-ind132"
+          },
+          {
+            "text": "Engineering & Construction companies in India",
+            "url": "https://www.naukri.com/engineering-and-construction-companies-in-india-ind164"
+          }
+        ]
+      },
+      {
+        "tab": "Company By Type",
+        "highlight": true,
+        "urlSet": [
+          {
+            "text": "Corporate companies in India",
+            "url": "https://www.naukri.com/corporate-companies-in-india-bs211"
+          },
+          {
+            "text": "Foreign MNC companies in India",
+            "url": "https://www.naukri.com/foreign-mnc-companies-in-india-bs213"
+          },
+          {
+            "text": "Indian MNC companies in India",
+            "url": "https://www.naukri.com/indian-mnc-companies-in-india-bs217"
+          },
+          {
+            "text": "Startup companies in India",
+            "url": "https://www.naukri.com/startup-companies-in-india-bs62"
+          },
+          {
+            "text": "Others companies in India",
+            "url": "https://www.naukri.com/others-companies-in-india-bs63"
+          }
+        ]
+      },
+      {
+        "tab": "Company By Functional Area",
+        "urlSet": [
+          {
+            "text": "Engineering - Software & QA companies in India",
+            "url": "https://www.naukri.com/engineering-software-and-qa-companies-in-india-fa5"
+          },
+          {
+            "text": "Sales & Business Development companies in India",
+            "url": "https://www.naukri.com/sales-and-business-development-companies-in-india-fa14"
+          },
+          {
+            "text": "Data Science & Analytics companies in India",
+            "url": "https://www.naukri.com/data-science-and-analytics-companies-in-india-fa3"
+          },
+          {
+            "text": "IT & Information Security companies in India",
+            "url": "https://www.naukri.com/it-and-information-security-companies-in-india-fa8"
+          },
+          {
+            "text": "Customer Success, Service & Operations companies in India",
+            "url": "https://www.naukri.com/customer-success-service-and-operations-companies-in-india-fa2"
+          },
+          {
+            "text": "UX, Design & Architecture companies in India",
+            "url": "https://www.naukri.com/ux-design-and-architecture-companies-in-india-fa15"
+          },
+          {
+            "text": "Marketing & Communication companies in India",
+            "url": "https://www.naukri.com/marketing-and-communication-companies-in-india-fa9"
+          },
+          {
+            "text": "Engineering - Hardware & Networks companies in India",
+            "url": "https://www.naukri.com/engineering-hardware-and-networks-companies-in-india-fa4"
+          },
+          {
+            "text": "Human Resources companies in India",
+            "url": "https://www.naukri.com/human-resources-companies-in-india-fa7"
+          },
+          {
+            "text": "Project & Program Management companies in India",
+            "url": "https://www.naukri.com/project-and-program-management-companies-in-india-fa12"
+          }
+        ]
+      }
+    ]
+  },
+  "groupDetails": [
+    {
+      "groupId": 658378,
+      "groupName": "People Tech",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/658378.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/658378.gif"
+      },
+      "groupTags": {
+        "businessSize": [
+          "Corporate"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company",
+          "AmbitionBox Top 2000 companies"
+        ],
+        "offeringType": [
+          "Service"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "employeesCount": [
+          "1001-5000 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2006"
+        ]
+      },
+      "groupJobsURL": "/people-tech-overview-658378?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 2.7,
+      "reviewsCount": 416,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 4585285,
+      "groupName": "C Com Enterprises",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/4585285.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/4585285.gif"
+      },
+      "groupTags": {
+        "businessSize": [
+          "Corporate"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Service"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "employeesCount": [
+          "11-50 emp."
+        ],
+        "foundingYear": [
+          "Founded: 1998"
+        ]
+      },
+      "groupJobsURL": "/c-com-enterprises-overview-4585285?tab=jobs",
+      "hasLiveJob": true,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 9714453,
+      "groupName": "BGD Tech",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/9714453.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/9714453.gif"
+      },
+      "groupTags": {
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "foundingYear": [
+          "Founded: 2022"
+        ]
+      },
+      "groupJobsURL": "/bgd-tech-overview-9714453?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 3.6,
+      "reviewsCount": 48,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 4093628,
+      "groupName": "Nettv4u",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/4093628.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/4093628.gif"
+      },
+      "groupTags": {
+        "businessSize": [
+          "Startup"
+        ],
+        "natureofBusiness": [
+          "B2C"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Service"
+        ],
+        "primaryIndustry": [
+          "Internet"
+        ],
+        "employeesCount": [
+          "11-50 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2014"
+        ]
+      },
+      "groupJobsURL": "/nettv4u-overview-4093628?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 3.9,
+      "reviewsCount": 16,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 309766,
+      "groupName": "Systech Solutions",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/309766.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/309766.gif"
+      },
+      "groupTags": {
+        "businessSize": [
+          "Foreign MNC"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Service"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "employeesCount": [
+          "501-1000 emp."
+        ],
+        "foundingYear": [
+          "Founded: 1993"
+        ]
+      },
+      "groupJobsURL": "/systech-solutions-overview-309766?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 3.6,
+      "reviewsCount": 108,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "hq",
+        "employeesCount",
+        "foundingYear",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 447940,
+      "groupName": "Subex",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/447940.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/447940.gif"
+      },
+      "groupTags": {
+        "topCompany": [
+          "TOP"
+        ],
+        "businessSize": [
+          "Indian MNC"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Public"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "primaryIndustry": [
+          "Emerging Technologies"
+        ],
+        "employeesCount": [
+          "501-1000 emp."
+        ],
+        "foundingYear": [
+          "Founded: 1992"
+        ]
+      },
+      "groupJobsURL": "/subex-overview-447940?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 3.5,
+      "reviewsCount": 370,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 4636677,
+      "groupName": "Unikul Solutions",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/4636677.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/4636677.gif"
+      },
+      "groupTags": {
+        "businessSize": [
+          "Corporate"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Service"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "employeesCount": [
+          "11-50 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2009"
+        ]
+      },
+      "groupJobsURL": "/unikul-solutions-overview-4636677?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 1.4,
+      "reviewsCount": 6,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 4641029,
+      "groupName": "Xtensible Software Technologies",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/4641029.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/4641029.gif"
+      },
+      "groupTags": {
+        "businessSize": [
+          "Corporate"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Service"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "employeesCount": [
+          "51-200 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2004"
+        ]
+      },
+      "groupJobsURL": "/xtensible-software-technologies-overview-4641029?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 3.3,
+      "reviewsCount": 12,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 4544768,
+      "groupName": "MRI Software",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/4544768.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/4544768.gif"
+      },
+      "groupTags": {
+        "primaryIndustry": [
+          "Internet"
+        ],
+        "employeesCount": [
+          "201-500 emp."
+        ],
+        "foundingYear": [
+          "Founded: 1971"
+        ]
+      },
+      "groupJobsURL": "/mri-software-overview-4544768?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 3.8,
+      "reviewsCount": 61,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 4690497,
+      "groupName": "Ecifm Solutions",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/4690497.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/4690497.gif"
+      },
+      "groupTags": {
+        "businessSize": [
+          "Foreign MNC"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Service"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "employeesCount": [
+          "11-50 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2000"
+        ]
+      },
+      "groupJobsURL": "/ecifm-solutions-overview-4690497?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 3.8,
+      "reviewsCount": 25,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "hq",
+        "employeesCount",
+        "foundingYear",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 544334,
+      "groupName": "Mxicoders Software Solutions",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/544334.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/544334.gif"
+      },
+      "groupTags": {
+        "businessSize": [
+          "Corporate"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Service"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "employeesCount": [
+          "11-50 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2005"
+        ]
+      },
+      "groupJobsURL": "/mxicoders-software-solutions-overview-544334?tab=jobs",
+      "hasLiveJob": true,
+      "reviewsCount": 1,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 7021485,
+      "groupName": "Shaip Ai Data",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/7021485.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/7021485.gif"
+      },
+      "groupTags": {
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ]
+      },
+      "groupJobsURL": "/shaip-ai-data-overview-7021485?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 3.3,
+      "reviewsCount": 32,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 4592705,
+      "groupName": "Excelsoft Technologies",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/4592705.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/4592705.gif"
+      },
+      "groupTags": {
+        "additionalTag": [
+          "Minicorn"
+        ],
+        "businessSize": [
+          "Indian MNC"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Service"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "employeesCount": [
+          "501-1000 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2000"
+        ]
+      },
+      "groupJobsURL": "/excelsoft-technologies-overview-4592705?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 3.6,
+      "reviewsCount": 145,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 4618701,
+      "groupName": "Pentabay",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/4618701.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/4618701.gif"
+      },
+      "groupTags": {
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Product",
+          "Service"
+        ],
+        "primaryIndustry": [
+          "Software Product"
+        ],
+        "employeesCount": [
+          "11-50 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2018"
+        ]
+      },
+      "groupJobsURL": "/pentabay-overview-4618701?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 4.5,
+      "reviewsCount": 15,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 1892176,
+      "groupName": "Testvagrant",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/1892176.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/1892176.gif"
+      },
+      "groupTags": {
+        "businessSize": [
+          "Startup"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "employeesCount": [
+          "51-200 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2014"
+        ]
+      },
+      "groupJobsURL": "/testvagrant-overview-1892176?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 3.4,
+      "reviewsCount": 40,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 4585751,
+      "groupName": "Cientra Techsolution",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/4585751.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/4585751.gif"
+      },
+      "groupTags": {
+        "businessSize": [
+          "Indian MNC"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Service"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "employeesCount": [
+          "501-1000 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2015"
+        ]
+      },
+      "groupJobsURL": "/cientra-techsolution-overview-4585751?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 3.5,
+      "reviewsCount": 73,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 4615505,
+      "groupName": "Nuvodev Technologies",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/4615505.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/4615505.gif"
+      },
+      "groupTags": {
+        "businessSize": [
+          "Corporate"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Service"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "employeesCount": [
+          "11-50 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2010"
+        ]
+      },
+      "groupJobsURL": "/nuvodev-technologies-overview-4615505?tab=jobs",
+      "hasLiveJob": true,
+      "reviewsCount": 3,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 377298,
+      "groupName": "Bristlecone",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/377298.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/377298.gif"
+      },
+      "groupTags": {
+        "topCompany": [
+          "TOP",
+          "Highly Rated by Women"
+        ],
+        "businessSize": [
+          "Foreign MNC"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company",
+          "AmbitionBox Top 2000 companies"
+        ],
+        "offeringType": [
+          "Service"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "employeesCount": [
+          "1001-5000 emp."
+        ],
+        "foundingYear": [
+          "Founded: 1998"
+        ]
+      },
+      "groupJobsURL": "/bristlecone-overview-377298?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 3.8,
+      "reviewsCount": 490,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "hq",
+        "employeesCount",
+        "foundingYear",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 4588959,
+      "groupName": "Cranes Software International",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/4588959.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/4588959.gif"
+      },
+      "groupTags": {
+        "businessSize": [
+          "Corporate"
+        ],
+        "natureofBusiness": [
+          "B2C",
+          "B2B"
+        ],
+        "ownershipType": [
+          "Public"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Product"
+        ],
+        "primaryIndustry": [
+          "Hardware & Networking"
+        ],
+        "employeesCount": [
+          "1001-5000 emp."
+        ],
+        "foundingYear": [
+          "Founded: 1991"
+        ]
+      },
+      "groupJobsURL": "/cranes-software-international-overview-4588959?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 3.4,
+      "reviewsCount": 24,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 1360392,
+      "groupName": "Hackerearth",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/1360392.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/1360392.gif"
+      },
+      "groupTags": {
+        "topCompany": [
+          "TOP"
+        ],
+        "businessSize": [
+          "Foreign MNC"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Product"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "employeesCount": [
+          "51-200 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2012"
+        ]
+      },
+      "groupJobsURL": "/hackerearth-overview-1360392?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 4.4,
+      "reviewsCount": 63,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "hq",
+        "employeesCount",
+        "foundingYear",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 1127820,
+      "groupName": "Trigyn Technologies",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/1127820.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/1127820.gif"
+      },
+      "groupTags": {
+        "topCompany": [
+          "TOP"
+        ],
+        "businessSize": [
+          "Indian MNC"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Public"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Service"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "employeesCount": [
+          "501-1000 emp."
+        ],
+        "foundingYear": [
+          "Founded: 1986"
+        ]
+      },
+      "groupJobsURL": "/trigyn-technologies-overview-1127820?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 3.7,
+      "reviewsCount": 187,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 196124,
+      "groupName": "6DegreesIT",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/196124.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/196124.gif"
+      },
+      "groupTags": {
+        "businessSize": [
+          "Foreign MNC"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Service"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "employeesCount": [
+          "51-200 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2006"
+        ]
+      },
+      "groupJobsURL": "/6degreesit-overview-196124?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 4.3,
+      "reviewsCount": 13,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "hq",
+        "employeesCount",
+        "foundingYear",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 4656921,
+      "groupName": "NICE",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/4656921.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/4656921.gif"
+      },
+      "groupTags": {
+        "businessSize": [
+          "Foreign MNC",
+          "Indian MNC"
+        ],
+        "natureofBusiness": [
+          "B2B",
+          "SaaS"
+        ],
+        "ownershipType": [
+          "Public"
+        ],
+        "employerType": [
+          "Company",
+          "AmbitionBox Top 2000 companies"
+        ],
+        "offeringType": [
+          "Service"
+        ],
+        "primaryIndustry": [
+          "Software Product"
+        ],
+        "employeesCount": [
+          "5001-10000 emp."
+        ],
+        "foundingYear": [
+          "Founded: 1986"
+        ]
+      },
+      "groupJobsURL": "/nice-overview-4656921?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 3.7,
+      "reviewsCount": 435,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "hq",
+        "employeesCount",
+        "foundingYear",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 4770263,
+      "groupName": "Java R&D",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/4770263.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/4770263.gif"
+      },
+      "groupTags": {
+        "businessSize": [
+          "Corporate"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Service"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "employeesCount": [
+          "201-500 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2008"
+        ]
+      },
+      "groupJobsURL": "/java-r-d-overview-4770263?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 3.3,
+      "reviewsCount": 113,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 289444,
+      "groupName": "Valuelabs",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/289444.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/289444.gif"
+      },
+      "groupTags": {
+        "topCompany": [
+          "TOP",
+          "Highly Rated by Women"
+        ],
+        "businessSize": [
+          "Indian MNC"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company",
+          "AmbitionBox Top 2000 companies"
+        ],
+        "offeringType": [
+          "Service"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "employeesCount": [
+          "5001-10000 emp."
+        ],
+        "foundingYear": [
+          "Founded: 1997"
+        ]
+      },
+      "groupJobsURL": "/valuelabs-overview-289444?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 3.8,
+      "reviewsCount": 1552,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 2041470,
+      "groupName": "GreyOrange",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/2041470.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/2041470.gif"
+      },
+      "groupTags": {
+        "topCompany": [
+          "TOP"
+        ],
+        "additionalTag": [
+          "Soonicorn"
+        ],
+        "businessSize": [
+          "Foreign MNC"
+        ],
+        "natureofBusiness": [
+          "B2B",
+          "SaaS"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company",
+          "AmbitionBox Top 2000 companies"
+        ],
+        "offeringType": [
+          "Service"
+        ],
+        "primaryIndustry": [
+          "Software Product"
+        ],
+        "employeesCount": [
+          "501-1000 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2011"
+        ]
+      },
+      "groupJobsURL": "/greyorange-overview-2041470?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 3.2,
+      "reviewsCount": 310,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "hq",
+        "employeesCount",
+        "foundingYear",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 2929802,
+      "groupName": "Coepd",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/2929802.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/2929802.gif"
+      },
+      "groupTags": {
+        "businessSize": [
+          "Corporate"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "LLC"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Service"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "employeesCount": [
+          "51-200 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2010"
+        ]
+      },
+      "groupJobsURL": "/coepd-overview-2929802?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 3,
+      "reviewsCount": 29,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 53542,
+      "groupName": "Advent Global Solutions",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/53542.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/53542.gif"
+      },
+      "groupTags": {
+        "businessSize": [
+          "Indian MNC"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Service"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "employeesCount": [
+          "1001-5000 emp."
+        ],
+        "foundingYear": [
+          "Founded: 1997"
+        ]
+      },
+      "groupJobsURL": "/advent-global-solutions-overview-53542?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 3.6,
+      "reviewsCount": 41,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 4616417,
+      "groupName": "Openwave Computing Services",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/4616417.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/4616417.gif"
+      },
+      "groupTags": {
+        "businessSize": [
+          "Foreign MNC"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Service"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "employeesCount": [
+          "51-200 emp."
+        ],
+        "foundingYear": [
+          "Founded: 1997"
+        ]
+      },
+      "groupJobsURL": "/openwave-computing-services-overview-4616417?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 2.8,
+      "reviewsCount": 24,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "hq",
+        "employeesCount",
+        "foundingYear",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 453806,
+      "groupName": "Kaizen It Services",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/453806.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/453806.gif"
+      },
+      "groupTags": {
+        "topCompany": [
+          "Work-Life Balance",
+          "Skill Development",
+          "Culture",
+          "Work Satisfaction"
+        ],
+        "businessSize": [
+          "Corporate"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Service"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "employeesCount": [
+          "1001-5000 emp."
+        ],
+        "foundingYear": [
+          "Founded: 1999"
+        ]
+      },
+      "groupJobsURL": "/kaizen-it-services-overview-453806?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 4.5,
+      "reviewsCount": 617,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 4578345,
+      "groupName": "Advaiya Solutions",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/4578345.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/4578345.gif"
+      },
+      "groupTags": {
+        "businessSize": [
+          "Corporate"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "employeesCount": [
+          "51-200 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2005"
+        ]
+      },
+      "groupJobsURL": "/advaiya-solutions-overview-4578345?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 3.9,
+      "reviewsCount": 32,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 4734053,
+      "groupName": "Onebill Software",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/4734053.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/4734053.gif"
+      },
+      "groupTags": {
+        "businessSize": [
+          "Foreign MNC"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Product",
+          "Service"
+        ],
+        "primaryIndustry": [
+          "Software Product"
+        ],
+        "employeesCount": [
+          "11-50 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2009"
+        ]
+      },
+      "groupJobsURL": "/onebill-software-overview-4734053?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 2.5,
+      "reviewsCount": 10,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "hq",
+        "employeesCount",
+        "foundingYear",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 4618091,
+      "groupName": "TenderTiger",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/4618091.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/4618091.gif"
+      },
+      "groupTags": {
+        "businessSize": [
+          "Corporate"
+        ],
+        "natureofBusiness": [
+          "B2C",
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Product",
+          "Service"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "employeesCount": [
+          "501-1000 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2006"
+        ]
+      },
+      "groupJobsURL": "/tendertiger-overview-4618091?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 3.3,
+      "reviewsCount": 191,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 59630,
+      "groupName": "Evergent Technologies",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/59630.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/59630.gif"
+      },
+      "groupTags": {
+        "businessSize": [
+          "Foreign MNC"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Product"
+        ],
+        "primaryIndustry": [
+          "Software Product"
+        ],
+        "employeesCount": [
+          "51-200 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2007"
+        ]
+      },
+      "groupJobsURL": "/evergent-technologies-overview-59630?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 3.5,
+      "reviewsCount": 37,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "hq",
+        "employeesCount",
+        "foundingYear",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 447016,
+      "groupName": "Oculusit",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/447016.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/447016.gif"
+      },
+      "groupTags": {
+        "topCompany": [
+          "TOP"
+        ],
+        "businessSize": [
+          "Foreign MNC"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Product"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "employeesCount": [
+          "501-1000 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2003"
+        ]
+      },
+      "groupJobsURL": "/oculusit-overview-447016?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 1.4,
+      "reviewsCount": 15,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "hq",
+        "employeesCount",
+        "foundingYear",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 3102272,
+      "groupName": "Bluewebspark",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/3102272.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/3102272.gif"
+      },
+      "groupTags": {
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Service"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "employeesCount": [
+          "51-200 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2012"
+        ]
+      },
+      "groupJobsURL": "/bluewebspark-overview-3102272?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 4.1,
+      "reviewsCount": 15,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 4843257,
+      "groupName": "Xongl Cloud",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/4843257.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/4843257.gif"
+      },
+      "groupTags": {
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Product"
+        ],
+        "primaryIndustry": [
+          "Software Product"
+        ],
+        "employeesCount": [
+          "11-50 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2018"
+        ]
+      },
+      "groupJobsURL": "/xongl-cloud-overview-4843257?tab=jobs",
+      "hasLiveJob": true,
+      "reviewsCount": 1,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 2884636,
+      "groupName": "Arivon Technologies",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/2884636.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/2884636.gif"
+      },
+      "groupTags": {
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Service"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "employeesCount": [
+          "51-200 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2017"
+        ]
+      },
+      "groupJobsURL": "/arivon-technologies-overview-2884636?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 2.2,
+      "reviewsCount": 5,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 1464038,
+      "groupName": "Adpushup",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/1464038.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/1464038.gif"
+      },
+      "groupTags": {
+        "businessSize": [
+          "Startup"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Product"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "employeesCount": [
+          "51-200 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2013"
+        ]
+      },
+      "groupJobsURL": "/adpushup-overview-1464038?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 3.9,
+      "reviewsCount": 47,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 4638839,
+      "groupName": "Vidushi Infotech",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/4638839.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/4638839.gif"
+      },
+      "groupTags": {
+        "businessSize": [
+          "Corporate"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Service"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "employeesCount": [
+          "11-50 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2003"
+        ]
+      },
+      "groupJobsURL": "/vidushi-infotech-overview-4638839?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 3,
+      "reviewsCount": 38,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 4640631,
+      "groupName": "Wisdomleaf Technologies",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/4640631.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/4640631.gif"
+      },
+      "groupTags": {
+        "businessSize": [
+          "Corporate"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Service"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "employeesCount": [
+          "51-200 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2003"
+        ]
+      },
+      "groupJobsURL": "/wisdomleaf-technologies-overview-4640631?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 4.2,
+      "reviewsCount": 23,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 4379958,
+      "groupName": "Applied Cloud Computing",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/4379958.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/4379958.gif"
+      },
+      "groupTags": {
+        "businessSize": [
+          "Indian MNC"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Product",
+          "Service"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "employeesCount": [
+          "51-200 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2010"
+        ]
+      },
+      "groupJobsURL": "/applied-cloud-computing-overview-4379958?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 2.8,
+      "reviewsCount": 51,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 609406,
+      "groupName": "Salt Technologies",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/609406.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/609406.gif"
+      },
+      "groupTags": {
+        "businessSize": [
+          "Startup"
+        ],
+        "natureofBusiness": [
+          "B2C"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Product",
+          "Service"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "employeesCount": [
+          "11-50 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2012"
+        ]
+      },
+      "groupJobsURL": "/salt-technologies-overview-609406?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 4.4,
+      "reviewsCount": 9,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 4576125,
+      "groupName": "AKS Interactive Solutions",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/4576125.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/4576125.gif"
+      },
+      "groupTags": {
+        "businessSize": [
+          "Corporate"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Service"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "hq": [
+          "India"
+        ],
+        "employeesCount": [
+          "11-50 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2009"
+        ]
+      },
+      "groupJobsURL": "/aks-interactive-solutions-overview-4576125?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 4.6,
+      "reviewsCount": 12,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 124792,
+      "groupName": "Info Edge",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/124792.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/124792.gif"
+      },
+      "groupTags": {
+        "topCompany": [
+          "TOP",
+          "Fortune India 500 (2021)",
+          "Fortune India 500",
+          "Highly Rated by Women"
+        ],
+        "additionalTag": [
+          "Conglomerate"
+        ],
+        "businessSize": [
+          "Corporate"
+        ],
+        "natureofBusiness": [
+          "B2C",
+          "B2B"
+        ],
+        "ownershipType": [
+          "Public"
+        ],
+        "employerType": [
+          "Company",
+          "AmbitionBox Top 2000 companies"
+        ],
+        "offeringType": [
+          "Product"
+        ],
+        "primaryIndustry": [
+          "Internet"
+        ],
+        "employeesCount": [
+          "5001-10000 emp."
+        ],
+        "foundingYear": [
+          "Founded: 1995"
+        ]
+      },
+      "groupJobsURL": "/info-edge-overview-124792?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 4,
+      "reviewsCount": 1823,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 6283813,
+      "groupName": "Plexusbit Software",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/6283813.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/6283813.gif"
+      },
+      "groupTags": {
+        "offeringType": [
+          "Service"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "hq": [
+          "India"
+        ],
+        "employeesCount": [
+          "11-50 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2011"
+        ]
+      },
+      "groupJobsURL": "/plexusbit-software-overview-6283813?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 4.7,
+      "reviewsCount": 17,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 245246,
+      "groupName": "Blazedream Technologies",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/245246.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/245246.gif"
+      },
+      "groupTags": {
+        "businessSize": [
+          "Corporate"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "employerType": [
+          "Company"
+        ],
+        "offeringType": [
+          "Service"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "foundingYear": [
+          "Founded: 1999"
+        ]
+      },
+      "groupJobsURL": "/blazedream-technologies-overview-245246?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 3.5,
+      "reviewsCount": 7,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    },
+    {
+      "groupId": 8314625,
+      "groupName": "Elixr Labs Technologies",
+      "groupLogo": {
+        "desktop": "https://img.naukimg.com/logo_images/groups/v1/8314625.gif",
+        "mobile": "https://img.naukimg.com/logo_images/groups/v1/mobile/8314625.gif"
+      },
+      "groupTags": {
+        "topCompany": [
+          "Work-Life Balance",
+          "Career Growth",
+          "Job Security",
+          "Salary & Benefits",
+          "Skill Development",
+          "Culture",
+          "Work Satisfaction"
+        ],
+        "businessSize": [
+          "Startup"
+        ],
+        "natureofBusiness": [
+          "B2B"
+        ],
+        "ownershipType": [
+          "Private"
+        ],
+        "primaryIndustry": [
+          "IT Services & Consulting"
+        ],
+        "employeesCount": [
+          "51-200 emp."
+        ],
+        "foundingYear": [
+          "Founded: 2021"
+        ]
+      },
+      "groupJobsURL": "/elixr-labs-technologies-overview-8314625?tab=jobs",
+      "hasLiveJob": true,
+      "rating": 4.6,
+      "reviewsCount": 88,
+      "tagsOrder": [
+        "businessSize",
+        "primaryIndustry",
+        "additionalTag",
+        "foundingYear",
+        "employeesCount",
+        "natureofBusiness"
+      ]
+    }
+  ]
+}
